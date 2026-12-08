@@ -12,6 +12,8 @@ This file tracks completed training and practical exercises. Only completed acti
 
 ## TryHackMe rooms completed
 
+**Progress snapshot (9 December 2026):** 56% of the path; 7 of 14 modules completed. Web Security Essentials completed in module 8. Next room: Detecting Web Attacks.
+
 - [x] Junior Security Analyst Intro
 - [x] SOC Role in Blue Team
 - [x] Humans as Attack Vectors
@@ -43,10 +45,22 @@ This file tracks completed training and practical exercises. Only completed acti
 - [x] Wireshark: Packet Operations
 - [x] Wireshark: Traffic Analysis
 - [x] NetworkMiner
+- [x] Network Security Essentials
+- [x] Network Discovery Detection
+- [x] Data Exfiltration Detection
+- [x] Man-in-the-Middle Detection
+- [x] IDS Fundamentals
+- [x] Snort
+- [x] Web Security Essentials
 
-The completed 31 related rooms provide guided practice in SOC and blue-team roles, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, dashboard visualisation, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, phishing-email investigation, and phishing analysis. The full SOC Level 1 path contains 14 sections. Completion of individual rooms does not mean the full path is complete. The MITRE room introduced the MITRE ATT&CK framework for describing and mapping adversary tactics and techniques.
+The completed 38 related rooms provide guided practice in SOC and blue-team roles, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, dashboard visualisation, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, phishing-email investigation, and phishing analysis. The full SOC Level 1 path contains 14 sections. Completion of individual rooms does not mean the full path is complete. The MITRE room introduced the MITRE ATT&CK framework for describing and mapping adversary tactics and techniques.
 
 ## Latest rooms completed
+
+### Network Security Monitoring and Web Security Essentials
+
+- Completed Network Security Monitoring, covering network discovery, data exfiltration, man-in-the-middle detection, IDS fundamentals and Snort.
+- Completed Web Security Essentials, covering foundational web security risks and protections.
 
 ### NetworkMiner
 
@@ -180,18 +194,18 @@ All activity above is simulated home-lab practice, not production SOC employment
 - Practising investigation of detections in a simulated EDR environment
 - Incident evidence documentation
 
-## SOC Level 1 learning path — planned coverage
+## SOC Level 1 learning path — module status
 
-The following topics are included in the path and will be marked as completed only after the corresponding training and exercises are finished:
+Module completion is recorded from the progress screenshot. Individual room names for module 7 follow the previously recorded curriculum.
 
-1. Blue Team Introduction
-2. SOC Team Internals
-3. Core SOC Solutions: EDR, SIEM, Splunk, Elastic and SOAR
-4. Cyber Defence Frameworks
-5. Phishing Analysis
-6. Network Traffic Analysis
-7. Network Security Monitoring
-8. Web Security Monitoring
+- [x] Blue Team Introduction
+- [x] SOC Team Internals
+- [x] Core SOC Solutions: EDR, SIEM, Splunk, Elastic and SOAR
+- [x] Cyber Defence Frameworks
+- [x] Phishing Analysis
+- [x] Network Traffic Analysis
+- [x] Network Security Monitoring
+- [ ] Web Security Monitoring — in progress
 9. Windows Security Monitoring
 10. Linux Security Monitoring
 11. Malware Concepts for SOC
