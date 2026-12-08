@@ -30,7 +30,9 @@ This is a personal learning environment, not a production SOC deployment or prof
 **Subscription:** Premium active (November 2026)  
 **Target:** Complete the SOC Level 1 learning path through guided labs and capstone investigations.
 
-Completed related rooms (31):
+**Progress snapshot (9 December 2026):** 56% of the path; 7 of 14 modules completed. Web Security Essentials completed in module 8. Next room: Detecting Web Attacks.
+
+Completed related rooms (38):
 
 - Junior Security Analyst Intro
 - SOC Role in Blue Team
@@ -63,6 +65,13 @@ Completed related rooms (31):
 - Wireshark: Packet Operations
 - Wireshark: Traffic Analysis
 - NetworkMiner
+- Network Security Essentials
+- Network Discovery Detection
+- Data Exfiltration Detection
+- Man-in-the-Middle Detection
+- IDS Fundamentals
+- Snort
+- Web Security Essentials
 
 Learning areas practised through these rooms include SOC and blue-team roles, introductory security operations, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, and dashboard visualisation, phishing-email investigation, phishing analysis fundamentals, phishing-analysis tools, and phishing analysis and phishing-prevention controls, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, SOAR orchestration, automation and response concepts, SOC playbooks, a threat-intelligence automation workflow, and the Pyramid of Pain framework, including the relative difficulty of changing hashes, IP addresses, domains, network/host artifacts, tools, and TTPs, and the seven stages of the Cyber Kill Chain from reconnaissance through actions on objectives, the broader Unified Kill Chain model for reconstructing intrusion activity, identifying risks, and finding mitigation opportunities, and the MITRE ATT&CK framework for categorising adversary tactics and techniques.
 
@@ -90,6 +99,11 @@ Skills covered:
 **Status:** Course completed.
 
 Course completion is recorded as training; no separate professional certification is claimed here.
+
+### Additional completed training areas
+
+- Network security monitoring: network discovery, data exfiltration and man-in-the-middle detection, IDS fundamentals and Snort.
+- Web security essentials: common web security risks and protections.
 
 ## Practical home-lab skills
 
@@ -162,9 +176,9 @@ Detailed documentation: [Ubuntu SSH Failed-Login Detection](Reports/ubuntu-ssh-f
 | Query language | Splunk Processing Language (SPL) |
 | Telemetry | Windows Event Logs, Linux `auth.log` |
 | Guided SOC training | TryHackMe, LetsDefend |
-| Network traffic analysis | Wireshark (introductory room practice) |
+| Network traffic analysis | Wireshark, NetworkMiner, Snort (guided training) |
 
-Tools such as Wazuh, Wireshark, Suricata, YARA, and threat-intelligence platforms are potential future learning areas unless documented as completed exercises elsewhere in this repository.
+Tools such as Wazuh, Suricata, YARA, and threat-intelligence platforms are potential future learning areas unless documented as completed exercises elsewhere in this repository.
 
 ## Learning roadmap
 
@@ -179,7 +193,7 @@ Tools such as Wazuh, Wireshark, Suricata, YARA, and threat-intelligence platform
 - [x] Create an SSH failed-login threshold detection.
 - [x] Configure and validate a scheduled Splunk alert.
 - [x] Complete the LetsDefend SOC Analyst Learning Path and earn its completion certificate.
-- [x] Complete thirty-one related TryHackMe rooms listed above.
+- [x] Complete thirty-eight related TryHackMe rooms listed above.
 - [ ] Complete all required rooms and capstone challenges in the TryHackMe SOC Level 1 learning path.
 - [ ] Earn the TryHackMe SOC Level 1 learning-path completion certificate.
 
