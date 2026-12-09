@@ -12,7 +12,7 @@ This file tracks completed training and practical exercises. Only completed acti
 
 ## TryHackMe rooms completed
 
-**Progress snapshot (9 December 2026):** 56% of the path; 7 of 14 modules completed. Web Security Essentials completed in module 8. Next room: Detecting Web Attacks.
+**Progress snapshot (9 December 2026):** Modules 1–7 completed; all four Web Security Monitoring rooms completed in module 8. Topic Transition Recap remains pending. Current overall percentage not shown in latest screenshot.
 
 - [x] Junior Security Analyst Intro
 - [x] SOC Role in Blue Team
@@ -52,10 +52,19 @@ This file tracks completed training and practical exercises. Only completed acti
 - [x] IDS Fundamentals
 - [x] Snort
 - [x] Web Security Essentials
+- [x] Detecting Web Attacks
+- [x] Detecting Web Shells
+- [x] Detecting Web DDoS
 
-The completed 38 related rooms provide guided practice in SOC and blue-team roles, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, dashboard visualisation, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, phishing-email investigation, and phishing analysis. The full SOC Level 1 path contains 14 sections. Completion of individual rooms does not mean the full path is complete. The MITRE room introduced the MITRE ATT&CK framework for describing and mapping adversary tactics and techniques.
+The completed 41 related rooms provide guided practice in SOC and blue-team roles, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, dashboard visualisation, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, phishing-email investigation, and phishing analysis. The full SOC Level 1 path contains 14 sections. Completion of individual rooms does not mean the full path is complete. The MITRE room introduced the MITRE ATT&CK framework for describing and mapping adversary tactics and techniques.
 
 ## Latest rooms completed
+
+### Web Security Monitoring
+
+- Web attack detection through log and network traffic analysis.
+- Web shell detection through logs, file systems and network traffic.
+- Web DDoS detection and protection strategies.
 
 ### Network Security Monitoring and Web Security Essentials
 
@@ -205,7 +214,7 @@ Module completion is recorded from the progress screenshot. Individual room name
 - [x] Phishing Analysis
 - [x] Network Traffic Analysis
 - [x] Network Security Monitoring
-- [ ] Web Security Monitoring — in progress
+- [ ] Web Security Monitoring — all four rooms completed; recap pending
 9. Windows Security Monitoring
 10. Linux Security Monitoring
 11. Malware Concepts for SOC
