@@ -30,9 +30,9 @@ This is a personal learning environment, not a production SOC deployment or prof
 **Subscription:** Premium active (November 2026)  
 **Target:** Complete the SOC Level 1 learning path through guided labs and capstone investigations.
 
-**Progress snapshot (9 December 2026):** Modules 1–7 completed; all four Web Security Monitoring rooms completed in module 8. Topic Transition Recap remains pending. Current overall percentage not shown in latest screenshot.
+**Progress snapshot (10 December 2026):** 70% of the path; 9 of 14 modules completed. Linux Security Monitoring in progress; Linux Logging for SOC and Linux Threat Detection 1 completed. Next room: Linux Threat Detection 2. Windows room names follow the previously recorded curriculum.
 
-Completed related rooms (41):
+Completed related rooms (47):
 
 - Junior Security Analyst Intro
 - SOC Role in Blue Team
@@ -75,6 +75,12 @@ Completed related rooms (41):
 - Detecting Web Attacks
 - Detecting Web Shells
 - Detecting Web DDoS
+- Windows Logging for SOC
+- Windows Threat Detection 1
+- Windows Threat Detection 2
+- Windows Threat Detection 3
+- Linux Logging for SOC
+- Linux Threat Detection 1
 
 Learning areas practised through these rooms include SOC and blue-team roles, introductory security operations, human-focused and systems-focused attack vectors, SOC L1 alert triage, alert reporting, escalation procedures and SOC communication, use of asset-inventory and network-map lookups, SOC workbooks, SOC performance metrics including MTTD, MTTA and MTTR, false-positive and threat-detection rates, EDR architecture and telemetry, endpoint detection and response capabilities, simulated EDR alert investigation, SIEM purpose and capabilities, centralised log visibility, Splunk core components and interface, data upload and foundational Splunk SIEM operation, Elastic Stack (ELK) components, log collection and parsing, log searching, VPN-log investigation, and dashboard visualisation, phishing-email investigation, phishing analysis fundamentals, phishing-analysis tools, and phishing analysis and phishing-prevention controls, foundational network traffic concepts, Wireshark operation, traffic-capture investigation, packet statistics, display filters, operators and functions, SOAR orchestration, automation and response concepts, SOC playbooks, a threat-intelligence automation workflow, and the Pyramid of Pain framework, including the relative difficulty of changing hashes, IP addresses, domains, network/host artifacts, tools, and TTPs, and the seven stages of the Cyber Kill Chain from reconnaissance through actions on objectives, the broader Unified Kill Chain model for reconstructing intrusion activity, identifying risks, and finding mitigation opportunities, and the MITRE ATT&CK framework for categorising adversary tactics and techniques.
 
@@ -111,6 +117,9 @@ Course completion is recorded as training; no separate professional certificatio
 - Web attack detection through log and network traffic analysis.
 - Web shell detection through logs, file systems and network traffic.
 - Web DDoS detection and protection strategies.
+
+- Completed Windows Security Monitoring, covering Windows logging and guided threat detection.
+- Completed Linux Logging for SOC and Linux Threat Detection 1, covering Linux log sources, SOC triage and detection of initial compromise indicators.
 
 ## Practical home-lab skills
 
@@ -200,7 +209,7 @@ Tools such as Wazuh, Suricata, YARA, and threat-intelligence platforms are poten
 - [x] Create an SSH failed-login threshold detection.
 - [x] Configure and validate a scheduled Splunk alert.
 - [x] Complete the LetsDefend SOC Analyst Learning Path and earn its completion certificate.
-- [x] Complete forty-one related TryHackMe rooms listed above.
+- [x] Complete forty-seven related TryHackMe rooms listed above.
 - [ ] Complete all required rooms and capstone challenges in the TryHackMe SOC Level 1 learning path.
 - [ ] Earn the TryHackMe SOC Level 1 learning-path completion certificate.
 
